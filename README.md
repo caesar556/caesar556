@@ -1,21 +1,126 @@
-# 💫 About Me:
-# Hi, I'm Bilal Hussein 👋<br><br>### Full-Stack Software Engineer<br><br>I'm a Full-Stack Software Engineer focused on building modern, scalable web applications and backend systems. My strongest area is backend development, while I also work comfortably across the full stack.<br><br>I mainly work with **TypeScript and JavaScript**, and I enjoy designing APIs, business logic, database architectures, authentication systems, and maintainable application architectures.<br><br>I have professional experience working with remote teams and production applications, contributing across both frontend and backend development.<br><br>---<br><br>## 🧑‍💻 Tech Stack<br><br>**Languages**<br><br>* TypeScript<br>* JavaScript<br>* Python<br>* GO<br><br>**Frontend**<br><br>* React<br>* Next.js<br>* Tailwind CSS<br>* shadcn/ui<br>* TanStack<br>* Zustand<br>* Redux Toolkit / RTK Query<br>* GSAP<br><br>**Backend**<br><br>* Node.js<br>* NestJS<br>* Express.js<br>* REST APIs<br>* Server Actions<br>* Authentication & Authorization<br>* RBAC<br>* JWT<br><br>**Databases**<br><br>* PostgreSQL<br>* Prisma<br>* TypeORM<br>* MongoDB<br>* Mongoose<br>* Redis<br><br>**DevOps & Tools**<br><br>* Docker<br>* Git & GitHub<br>* GitHub Actions<br>* pnpm<br>* Turborepo<br>* Playwright<br>* BullMQ<br><br>---<br><br>## ⚙️ Engineering Interests<br><br>* Backend Architecture<br>* System Design<br>* Database Design<br>* Multi-Tenant Systems<br>* Authentication & Authorization<br>* Caching<br>* Queues & Background Jobs<br>* Concurrency & Race Conditions<br>* API Design<br>* Performance & Scalability<br>* Software Engineering Practices<br><br>---<br><br>## 🛠️ Tools<br><br>```text<br>VS Code • Git • GitHub • GitHub Actions<br>Docker • pnpm • Turborepo • Playwright<br>Postman • Figma • Claude Code • Gemini<br>```<br><br>---<br><br>## 📈 Currently Improving<br><br>I'm continuously deepening my knowledge of **software engineering, system design, backend architecture, databases, and distributed systems**, with a focus on understanding the engineering decisions behind the code—not just implementing features.<br><br>> Building with TypeScript, thinking in systems, and continuously improving as an engineer.<br>
+# 👋 Hi, I'm Bilal Hussein
 
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer;Cybersecurity+Enthusiast;Web+Security+%26+Penetration+Testing;Reverse+Engineering+%26+Binary+Exploitation;Building+Security+Automation+Tools](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Full-Stack+Software+Engineer;Cybersecurity+Enthusiast;Web+Security+%26+Penetration+Testing;Reverse+Engineering+%26+Binary+Exploitation;Building+Security+Automation+Tools)" alt="Typing SVG" /> \</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/bilal-hussein-45442a388) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bilalhussien.dev5@gmail.com) 
+\<p align="center">   📍 Egypt 🇪🇬 · Software Engineering · Cybersecurity \</p>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=for-the-badge&logo=elasticsearch&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=for-the-badge&logo=sentry&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-FFFFFF?&style=for-the-badge&logo=opentelemetry&logoColor=black) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=caesar556&theme=react&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=caesar556&theme=react&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=caesar556&theme=react&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+\<p align="center">   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="YOUR_PORTFOLIO_URL">     \<img src="[https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=caesar556&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🚀 About Me
+
+I'm a Full-Stack Software Engineer interested in building reliable software and understanding how systems work under the hood.
+
+- 💻 Building full-stack web applications and scalable backend APIs.
+- 🔐 Exploring Web Security, Penetration Testing, and Bug Bounty.
+- 🧩 Practicing Reverse Engineering and Binary Exploitation through CTF challenges.
+- 🐍 Developing Python-based security automation tools.
+- ⚙️ Building autonomous security agents and intelligent reconnaissance systems.
+- 🎯 Continuously improving my skills through hands-on labs and real-world projects.
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,python,html,css](https://skillicons.dev/icons?i=js,ts,python,html,css)" />
+\</p>
+
+### Frontend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,redux](https://skillicons.dev/icons?i=react,nextjs,tailwind,redux)" />
+\</p>
+
+### Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,nestjs,prisma](https://skillicons.dev/icons?i=nodejs,express,nestjs,prisma)" />
+\</p>
+
+- REST APIs & Backend Architecture
+- Authentication & Authorization
+- Real-time Applications (Socket.IO)
+- Database Design & Integration
+
+### Databases & Infrastructure
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,postgres,redis,docker,linux,nginx,git,githubactions](https://skillicons.dev/icons?i=mongodb,postgres,redis,docker,linux,nginx,git,githubactions)" />
+\</p>
+
+### Cybersecurity & Reverse Engineering
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,bash,linux,docker](https://skillicons.dev/icons?i=python,bash,linux,docker)" />
+\</p>
+
+- Web Security & OWASP Top 10
+- Penetration Testing & Bug Bounty
+- Reconnaissance & Attack Surface Discovery
+- Reverse Engineering
+- Binary Exploitation (Pwn)
+- CTF Challenges
+
+**Security Tools:**
+
+`Burp Suite` · `Nmap` · `SQLmap` · `Ghidra` · `GDB` · `pwndbg` · `Metasploit` · `Wireshark`
+
+### AI & Security Automation
+
+- Python Security Automation
+- LLM-powered Agents
+- Tool Calling & Agent Workflows
+- API Integrations
+- Automated Reconnaissance
+- AI-assisted Security Testing
+
+## 🔥 Featured Projects
+
+### 🛡️ CAESAR OSM
+
+**Autonomous Offensive Security Agent**
+
+An AI-powered security agent designed to perform automated security assessments, make decisions based on tool outputs, and execute multi-step security workflows.
+
+- Autonomous reconnaissance and security testing.
+- Tool orchestration and execution.
+- Intelligent analysis of command outputs.
+- Multi-model LLM integration.
+- Reliability, context, and execution optimizations.
+
+**Technologies:** `Python` · `Go` · `LLMs` · `Docker` · `Linux`
+
+### 🔎 ReconX
+
+**Python-Based Bug Bounty Reconnaissance Tool**
+
+A modular reconnaissance automation tool designed to discover and analyze web attack surfaces.
+
+- Subdomain enumeration.
+- HTTP probing and asset discovery.
+- DNS and CNAME analysis.
+- JavaScript endpoint mining.
+- API discovery.
+- Structured results and execution reporting.
+
+**Technologies:** `Python` · `Subfinder` · `HTTPX` · `Katana` · `Rich`
+
+## 🏆 CTF & Practical Experience
+
+- Actively solving Reverse Engineering and Web Security challenges.
+- Participating in CyberTalents CTF challenges.
+- Practicing binary analysis and exploitation in controlled labs.
+- Building practical skills through Hack The Box and vulnerable environments.
+- Developing custom tools to automate security workflows.
+
+---
+
+\<p align="center">
+&#x20; \<b>Building software. Breaking things in labs. Learning how systems work.\</b>
+\</p>
+
+\<p align="center">
+&#x20; Let's connect and build something meaningful.
+\</p>
