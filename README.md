@@ -1,10 +1,24 @@
 # 👋 Hi, I'm Bilal Hussein
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer;Cybersecurity+Enthusiast;Web+Security+%26+Penetration+Testing;Reverse+Engineering+%26+Binary+Exploitation;Building+Security+Automation+Tools](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Full-Stack+Software+Engineer;Cybersecurity+Enthusiast;Web+Security+%26+Penetration+Testing;Reverse+Engineering+%26+Binary+Exploitation;Building+Security+Automation+Tools)" alt="Typing SVG" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer;Cybersecurity+Enthusiast;Web+Security+%26+Penetration+Testing;Reverse+Engineering+%26+Binary+Exploitation;Building+Security+Automation+Tools](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Full-Stack+Software+Engineer;Cybersecurity+Enthusiast;Web+Security+%26+Penetration+Testing;Reverse+Engineering+%26+Binary+Exploitation;Building+Security+Automation+Tools)" alt="Typing SVG" />
+\</p>
 
-\<p align="center">   📍 Egypt 🇪🇬 · Software Engineering · Cybersecurity \</p>
+\<p align="center">
+&#x20; 📍 Egypt 🇪🇬 · Software Engineering · Cybersecurity
+\</p>
 
-\<p align="center">   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="YOUR_PORTFOLIO_URL">     \<img src="[https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="YOUR_LINKEDIN_URL">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="YOUR_PORTFOLIO_URL">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:YOUR_EMAIL">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
@@ -115,12 +129,19 @@ A modular reconnaissance automation tool designed to discover and analyze web at
 - Building practical skills through Hack The Box and vulnerable environments.
 - Developing custom tools to automate security workflows.
 
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=transparent&title_color=38BDF8&icon_color=A78BFA&text_color=8B949E](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&hide_border=true\&theme=transparent\&title_color=38BDF8\&icon_color=A78BFA\&text_color=8B949E)" height="165" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=transparent&title_color=38BDF8&text_color=8B949E](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&hide_border=true\&theme=transparent\&title_color=38BDF8\&text_color=8B949E)" height="165" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=transparent&hide_border=true&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=transparent\&hide_border=true\&ring=38BDF8\&fire=A78BFA\&currStreakLabel=38BDF8)" />
+\</p>
+
 ---
 
-\<p align="center">
-&#x20; \<b>Building software. Breaking things in labs. Learning how systems work.\</b>
-\</p>
+\<p align="center">   \<b>Building software. Breaking things in labs. Learning how systems work.\</b> \</p>
 
-\<p align="center">
-&#x20; Let's connect and build something meaningful.
-\</p>
+\<p align="center">   Let's connect and build something meaningful. \</p>
